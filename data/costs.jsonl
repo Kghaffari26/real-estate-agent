@@ -490,3 +490,4 @@
 {"ts": "2026-11-27T23:09:41Z", "kind": "run", "agent": "real_estate", "run_id": "2026-11-27T23-09-25Z-4f8b65", "status": "failed", "calls": 0, "run_usd": 0.0}
 {"ts": "2026-12-04T22:17:31Z", "kind": "run", "agent": "real_estate", "run_id": "2026-12-04T22-17-06Z-318c97", "status": "failed", "calls": 0, "run_usd": 0.0}
 {"ts": "2026-12-12T07:22:07Z", "kind": "run", "agent": "real_estate", "run_id": "2026-12-12T07-21-35Z-919052", "status": "failed", "calls": 0, "run_usd": 0.0}
+{"ts": "2026-12-18T19:27:26Z", "kind": "run", "agent": "real_estate", "run_id": "2026-12-18T19-26-57Z-7a3fc8", "status": "failed", "calls": 0, "run_usd": 0.0}
